@@ -7,14 +7,18 @@ type ProductProps = {
 
 export const Product = ({ updateCart, product }: ProductProps) => {
   return (
-    <div className="p-4 rounded-xl bg-neutral-200 shadow-md flex flex-col gap-3.5">
-      <img src="" alt="" className="h-48 w-full object-contain" />
+    <div className="p-4 rounded-xl bg-neutral-50 shadow-md flex flex-col gap-3.5">
+      <img
+        src="https://www.pixsector.com/cache/517d8be6/av5c8336583e291842624.png"
+        alt=""
+        className="h-48 w-full object-contain"
+      />
       <div>
         <h1>{product.title}</h1>
         <p>{product.details.description}</p>
       </div>
       <button
-        className="px-4 py-2 text-white bg-fuchsia-600 rounded-xl hover:bg-fuchsia-500"
+        className="px-4 py-2 text-black bg-yellow-500 rounded-xl hover:bg-yellow-400"
         disabled={product.status === "available" ? false : true}
         onClick={() => updateCart((p) => [...p, product])}
       >

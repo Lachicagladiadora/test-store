@@ -16,3 +16,5 @@ export const INFORMATION = [
 ];
 
 export const CONTACT = ["GitHub", "Documentation", "Source code"];
+
+export const PAGE_OFFSET = 10;

@@ -20,13 +20,12 @@ export const Header = ({
     <div className="w-full h-28 bg-zinc-200 py-2">
       <div className="w-full max-w-[900px] h-1/2 mx-auto flex justify-between items-center ">
         <button>StoreTest</button>
-        {CATEGORIES.map((c) => (
+        {CATEGORIES.map((c, i) => (
           <button
+            key={i}
             onClick={() => updatePage(c)}
             className={`capitalize ${
-              currentPage.name === c.name
-                ? "font-bold text-fuchsia-700"
-                : "text-neutral-800"
+              currentPage.name === c.name ? "font-bold" : "text-neutral-800"
             }`}
           >
             {c.name}
@@ -34,7 +33,7 @@ export const Header = ({
         ))}
         <button className="relative">
           🛍️
-          <div className="absolute size-5 -top-3 -right-3 rounded-full bg-fuchsia-600 text-white text-xs p-0.5">
+          <div className="absolute size-5 -top-3 -right-3 rounded-full bg-yellow-400 text-black text-xs p-0.5">
             {cartList.length}
           </div>
         </button>
